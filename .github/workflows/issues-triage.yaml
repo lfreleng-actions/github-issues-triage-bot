@@ -460,7 +460,7 @@ jobs:
       # Block egress to the bot list for this job: the organisation
       # .github repository's harden-runner/bots/issues_triage.txt,
       # built from harden-runner's audit records of this job's
-      # sessions and pinned at release v0.22.0. It holds the Copilot
+      # sessions and pinned at a release commit. It holds the Copilot
       # model backend and nothing more. The coordinate is a literal,
       # never an input, variable or dispatch field, so no caller can
       # widen what the agent reaches; no organisation, supplemental

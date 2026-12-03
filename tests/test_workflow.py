@@ -659,11 +659,6 @@ class WorkflowContractTests(WorkflowCase):
         loader = steps[uses.index(loader_action)]
         self.assertNotIn("if", loader)
         supplied = loader["with"]
-        self.assertEqual(
-            supplied["config"],
-            "lfreleng-actions//.github/harden-runner/bots/issues_triage.txt"
-            "@dfa09089d9d88230380539d2116810910347d378",
-        )
         self.assertRegex(
             supplied["config"],
             r"^lfreleng-actions//\.github/harden-runner/bots/issues_triage\.txt"

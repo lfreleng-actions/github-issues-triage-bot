@@ -225,8 +225,8 @@ pin on the baseline alone.
 
 Propose always runs in block mode against its own list, not the
 organisation's: `harden-runner/bots/issues_triage.txt` in the
-organisation `.github` repository, pinned at release v0.22.0
-(`dfa09089d9d88230380539d2116810910347d378`). The organisation built
+organisation `.github` repository, pinned to the commit of a
+`.github` release. The organisation built
 that list from harden-runner's audit records of this job's sessions,
 every one of which reached its six hosts and no other; it holds the Copilot
 model backend (`api.githubcopilot.com` and its enterprise endpoint)
