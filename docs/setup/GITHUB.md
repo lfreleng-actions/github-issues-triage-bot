@@ -151,7 +151,7 @@ organisation) or with inline endpoints in
 `harden_runner_extra_endpoints`. The Propose job always blocks,
 against a fixed list the workflow names as a literal:
 `harden-runner/bots/issues_triage.txt` in the organisation `.github`
-repository at v0.22.0, which holds the model backend
+repository, pinned to a release commit. That list holds the model backend
 (`api.githubcopilot.com:443` and its enterprise endpoint). No input
 widens that list. Read [Design §7.1](../development/DESIGN.md#71-egress)
 for what still sits on that runner and what the design does about
