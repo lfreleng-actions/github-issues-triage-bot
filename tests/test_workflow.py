@@ -1269,6 +1269,13 @@ class WorkflowScriptTests(WorkflowCase):
             (1, 2, "::error::docker info failed with status 2"),
             (1, 1, None),
         )
+        # The step runs ``timeout 30 docker info``. The fixture's PATH
+        # holds only its own bin and os.defpath, which carries no
+        # timeout on macOS, so supply one that drops the duration and
+        # runs the rest: every platform then runs the same commands.
+        timeout = self.root / "bin" / "timeout"
+        timeout.write_text('#!/bin/sh\nshift\nexec "$@"\n', encoding="utf-8")
+        timeout.chmod(0o755)
         for sudo_status, docker_status, error in cases:
             with self.subTest(sudo=sudo_status, docker=docker_status):
                 log.write_text("", encoding="utf-8")
