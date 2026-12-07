@@ -59,7 +59,7 @@ jobs:
       skip_agent: true
       harden_runner_egress: 'block'
       # yamllint disable-line rule:line-length
-      harden_runner_allowlist: '@6e6cab073a93c0d58e4e8846d44e1cbddbac975b'  # v0.21.0
+      harden_runner_allowlist: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
       assets_repository: >-
         ${{ github.event.pull_request.head.repo.full_name }}
       assets_ref: "${{ github.event.pull_request.head.sha }}"
@@ -82,7 +82,7 @@ jobs:
       retriage: true
       harden_runner_egress: 'block'
       # yamllint disable-line rule:line-length
-      harden_runner_allowlist: '@6e6cab073a93c0d58e4e8846d44e1cbddbac975b'  # v0.21.0
+      harden_runner_allowlist: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
       assets_repository: "${{ github.repository }}"
       assets_ref: "${{ github.sha }}"
     secrets:
