@@ -478,7 +478,7 @@ jobs:
         uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
           # yamllint disable-line rule:line-length
-          config: 'lfreleng-actions//.github/harden-runner/bots/issues_triage.txt@dfa09089d9d88230380539d2116810910347d378'  # v0.22.0
+          config: 'lfreleng-actions//.github/harden-runner/bots/issues_triage.txt@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
           allow_list_summary: 'false'
 
       - name: 'Harden runner'
