@@ -123,7 +123,7 @@ jobs:
         # inherited value could start a planted uv: the step names the
         # directory 'Install Python' installs into instead.
         # yamllint disable-line rule:line-length
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e  # v10.4.1
         with:
           working-directory: "${{ runner.temp }}"
           tool-bin-dir: "${{ runner.temp }}/uv-tool-bin"
@@ -299,7 +299,7 @@ jobs:
         # inherited value could start a planted uv: the step names the
         # directory 'Install Python' installs into instead.
         # yamllint disable-line rule:line-length
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e  # v10.4.1
         with:
           working-directory: "${{ runner.temp }}"
           tool-bin-dir: "${{ runner.temp }}/uv-tool-bin"
@@ -424,7 +424,7 @@ jobs:
         # inherited value could start a planted uv: the step names the
         # directory 'Install Python' installs into instead.
         # yamllint disable-line rule:line-length
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e  # v10.4.1
         with:
           working-directory: "${{ runner.temp }}"
           tool-bin-dir: "${{ runner.temp }}/uv-tool-bin"
